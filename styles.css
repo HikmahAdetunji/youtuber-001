@@ -1,0 +1,163 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Quattrocento:wght@400;700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap");
+
+:root {
+  --primary-color: #6a5acd;
+  --secondary-color: #c71585;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Source Code Pro", monospace;
+  color: black;
+  line-height: 1.6;
+}
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+h1 {
+  font-weight: 300;
+  line-height: 1.2;
+  margin: 10px 0;
+}
+/*Navbar*/
+.navbar {
+  height: 70px;
+
+  top: 0;
+  z-index: 1000;
+}
+.navbar ul {
+  display: flex;
+}
+.navbar .flex {
+  justify-content: space-between;
+}
+
+.navbar a {
+  padding: 10px;
+  margin: 0 5px;
+}
+
+/*Homebody*/
+.homebody-heading {
+  font-weight: 500;
+  font-size: 40px;
+  padding: 20px 0;
+  margin: 50px 0;
+  color: var(--secondary-color);
+}
+
+/*Home-overview*/
+
+.overview {
+  color: black;
+  padding: 100px 0;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.about a {
+  color: black;
+}
+.about {
+  background:
+    linear-gradient(rgba(106, 90, 205, 0.7), rgba(106, 90, 205, 0.7)),
+    url(person2.png);
+  background-size:
+    100% 100%,
+    60%;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+}
+
+.work a {
+  color: black;
+}
+.work {
+  background:
+    linear-gradient(rgba(106, 90, 205, 0.9), rgba(106, 90, 205, 0.7)),
+    url(images/typewriter0.png);
+
+  background-position:
+    center,
+    center 100%;
+  background-size:
+    100% 100%,
+    90%;
+  background-repeat: no-repeat, no-repeat;
+}
+
+.contact a {
+  color: black;
+}
+.contact {
+  background:
+    linear-gradient(rgba(106, 90, 205, 0.7), rgba(106, 90, 205, 0.7)),
+    url(images/envelope.png);
+
+  background-position:
+    center,
+    center 75%;
+  background-size:
+    100% 100%,
+    70%;
+  background-repeat: no-repeat, no-repeat;
+}
+.card {
+  position: relative;
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 28px;
+  font-weight: 500;
+  cursor: pointer;
+  overflow: hidden;
+}
+/*Utilities*/
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: auto;
+  padding: 0 40px;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 15px;
+  margin: 0 50px;
+}
